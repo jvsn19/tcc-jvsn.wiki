@@ -6,9 +6,6 @@
   - Grafos de De Bruijn não são tão eficientes em complexidade de espaço, sendo um problema para realizar algumas consultas
   - A ideia geral do TCC é pesquisar e desenvolver uma estrutura de dados baseada em sketches, assim como [Filtro de Bloom](#bloom_filter_ref), para representar um Grafo de De Bruijn para ser possível realizar consultas no mesmo de forma eficiente
 
-ADJASDJS
-ADJASDJS
-
 # Bibliografia
 [1](#bloom_filter_ref). [Bloom Filter](https://en.wikipedia.org/wiki/Bloom_filter)
 
