@@ -1,5 +1,3 @@
-# Reuniões Semanais
-
 ## 02/06/2021 - Paguso, João
 - Reunião inicial para discutir o que será feito
   - [Grafos de De Bruijn](#de_bruijn_graph_ref) é uma estrutura de dados cuja uma das aplicações é a representação de um genoma. 
