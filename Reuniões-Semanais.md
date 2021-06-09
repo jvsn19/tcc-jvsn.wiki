@@ -1,3 +1,25 @@
+## 09/06/21 - P, J
+- Definir:
+  - Representação de GdB
+  - Operações
+- Para começar levantamento bibliográfico, dar uma olhada em [Chikhi 2013](#chikhi2013), [Salikhov 2014](#salikhov2014)
+- Começar a procurar literatura sobre Sketches para grafos 
+  - No livro [Graham 2020]
+  - outras refs
+- Cronograma de Atividades
+
+| Mês | Jun | Jul | Ago | Set | Out | Nov | Dez |
+|-----|-----|-----|-----|-----|-----|-----|-----|
+| T1  | *   | *   |     |     |     |     |     |
+| T2  |     | *   | *   | *   | *   |     |     |
+| T3  |     |     |     | *   | *   |     |     |
+| T4  |     |     |     |     | *   | *   | *   |
+
+* **T1** Levantamento bibliográfico do estado da arte,com foco nos objetivos em repertoriar as principais técnicas de data sketching para grafos em geral e GdB em particular
+* **T2** Desenvolvimento do projeto. Avaliar e propor alternativas e/ou extensões aos métodos identificados na Tarefa T1
+* **T3** Análise experimental comparativa do desempenho dos métodos propostos e implementados relativamente a outras alternativas repertoriadas na Tarefa T1
+* **T4** Documentação do projeto = escrita da monografia.
+
 ## 02/06/2021 - Paguso, João
 - Reunião inicial para discutir o que será feito
   - [Grafos de De Bruijn](#de_bruijn_graph_ref) é uma estrutura de dados cuja uma das aplicações é a representação de um genoma. 
@@ -9,4 +31,8 @@
 
 [2](#de_bruijn_graph_ref). [De Bruijn Graph Wikipedia](https://en.wikipedia.org/wiki/De_Bruijn_graph#:~:text=In%20graph%20theory%2C%20an%20%2Ddimensional,multiple%20times%20in%20a%20sequence.)
 
+[3](#chikhi2013) [Space-efficient and exact de Bruijn graph representation based on a Bloom filter](https://almob.biomedcentral.com/articles/10.1186/1748-7188-8-22)
 
+[4](#salikhov2014) [Using cascading Bloom filters to improve the memory usage for de Bruijn graphs](https://almob.biomedcentral.com/articles/10.1186/1748-7188-9-2)
+
+[5] (#graham2020) [Small summaries for big data](http://dimacs.rutgers.edu/~graham/ssbd.html)
