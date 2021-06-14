@@ -1,5 +1,4 @@
-# De Bruijn Graph
-## What is it?
+# What is it?
 In Graph Theory, the De Bruijn Graph is a **directed** that represents a string S divided in substrings of lenght k (called *k-mers*). For example:
 ```
 S = ABCABCD; k = 3
@@ -10,4 +9,4 @@ An edge between those k sets occurs when, giving a "shift operation", if a suffi
 ABC -> BCA, BCD
 BCA -> CAB
 ```
-#### OBS: Note here that the *k-mer* ABC matches with two other *k-mers*
+**OBS: Note here that the *k-mer* ABC matches with two other *k-mers***
