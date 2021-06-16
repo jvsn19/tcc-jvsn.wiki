@@ -36,3 +36,5 @@
 4. [Using cascading Bloom filters to improve the memory usage for de Bruijn graphs](https://almob.biomedcentral.com/articles/10.1186/1748-7188-9-2)
 
 5. [Small summaries for big data](http://dimacs.rutgers.edu/~graham/ssbd.html)
+
+6. [De Novo Assembly](https://thesequencingcenter.com/knowledge-base/de-novo-assembly/#:~:text=De%20novo%20assembly%20is%20a,or%20order%20of%20those%20fragments.)
