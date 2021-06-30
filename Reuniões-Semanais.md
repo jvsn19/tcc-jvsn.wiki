@@ -1,3 +1,10 @@
+## 30/06/21 - P, J
+- Estudar survey [10] (por cima) para mapear métodos de sumarização de grafos
+- Estudar papers de sumarização de streams de grafos [7-9] para identificar possibilidade de aplicação a GdB
+  - Pontos chave:
+    - Uso de memória
+    - Operações suportadas (se possível dizer, em que tempo)
+
 ## 09/06/21 - P, J
 - Definir:
   - Representação de GdB
@@ -38,3 +45,11 @@
 5. [Small summaries for big data](http://dimacs.rutgers.edu/~graham/ssbd.html)
 
 6. [De Novo Assembly](https://thesequencingcenter.com/knowledge-base/de-novo-assembly/#:~:text=De%20novo%20assembly%20is%20a,or%20order%20of%20those%20fragments.)
+
+7. [gSketch: On Query Estimation in Graph Streams](https://arxiv.org/abs/1111.7167)
+
+8. [On Summarizing Graph Streams](https://arxiv.org/abs/1510.02219)
+
+9. [Fast and Accurate Graph Stream Summarization](https://arxiv.org/abs/1809.01246)
+
+10. [Graph Summarization Methods and Applications](https://arxiv.org/abs/1612.04883)
