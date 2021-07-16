@@ -1,3 +1,9 @@
+## 16/07/21 - P, J
+TODO: 
+- Estudar [9]
+- Rever [4] para compreender espaço (tamanho FB fixo? se sim, pq reporta tamanho em fç do #kmers distintos?)
+
+
 ## 30/06/21 - P, J
 - Estudar survey [10] (por cima) para mapear métodos de sumarização de grafos
 - Estudar papers de sumarização de streams de grafos [7-9] para identificar possibilidade de aplicação a GdB
@@ -53,3 +59,5 @@
 9. [Fast and Accurate Graph Stream Summarization](https://arxiv.org/abs/1809.01246)
 
 10. [Graph Summarization Methods and Applications](https://arxiv.org/abs/1612.04883)
+
+11. [Graph Stream Summarization: From Big Bang to Big Crunch](https://qingchen3.github.io/publications/tang2016graph.pdf)
