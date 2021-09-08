@@ -1,3 +1,8 @@
+## 08/09/2021 - P, J
+- [Pizza&Chili corpus DNA sequence](http://pizzachili.dcc.uchile.cl/texts/dna/)
+- [CppCon 2015: Milian Wolff "Heaptrack: A Heap Memory Profiler for Linux"](https://www.youtube.com/watch?v=myDWLPBiHn0)
+
+
 ## 16/07/21 - P, J
 TODO: 
 - Estudar [9]
