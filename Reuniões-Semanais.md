@@ -1,3 +1,14 @@
+## 13/10/2021 - P, J
+- Desenvolver novo algoritmo para mapear as edges de um grafo de DeBruijn
+  - O algoritmo leva em consideração que, para cada kmer, os próximos kmers só podem ir por 4 caminhos => A, C, G, T (1 byte é mais do que o suficiente)
+  - O algoritmo consiste em uma hash table onde as chaves são k-1 mers e os valores são bitmasks de 4 bits no mínimo
+  - A função de hashing deve ser implementada com a ideia de um rolling hash para eliminar a complexidade das funções de hash
+  - O tamanho da estrutura deve ser customizável
+  - Analisar: 
+    - Necessidade de predefinir o tamanho máximo de kmers
+    - Necessidade de adicionar alguma lógica de fingerprint
+    - Número de colisões
+- Escrever a proposta do TG
 ## 08/09/2021 - P, J
 - [Pizza&Chili corpus DNA sequence](http://pizzachili.dcc.uchile.cl/texts/dna/)
 - [CppCon 2015: Milian Wolff "Heaptrack: A Heap Memory Profiler for Linux"](https://www.youtube.com/watch?v=myDWLPBiHn0)
