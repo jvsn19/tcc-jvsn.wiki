@@ -77,3 +77,5 @@ TODO:
 10. [Graph Summarization Methods and Applications](https://arxiv.org/abs/1612.04883)
 
 11. [Graph Stream Summarization: From Big Bang to Big Crunch](https://qingchen3.github.io/publications/tang2016graph.pdf)
+
+12. [Why are de Bruijn graphs useful for genome assembly?](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5531759/)
