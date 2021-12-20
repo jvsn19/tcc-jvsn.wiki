@@ -1,3 +1,25 @@
+## Roteiro apresentação TCC
+
+1. Título - apresentação 1sl
+2. Motivação - representação de sequências biológicas 1sl
+3. Definição do problema: 2sl (1 p/ GdB + 1 p/operações)
+Dado: sequência X
+Construir GdB G(X) com suporte a:
+- Inserção - explicar cada op
+- Consulta
+- travessia
+4. Solução: 4sl 1p/c item abaixo
+- Ideia básica: hashtable de chaves=vertices/kmers valores=arestas
+- Representação dos vértices: kmer---(rolling hash)---> valor numerico ---(fib hashing)--->posição na tabela
+- Representação das arestas: bitmasks 
+- Colições: fingerprints + buffer
+5. Resultados +- 3sl
+- resumo dos resultados do Cap 4
+- cada slide = descrição do experimento + tabela ou  gráfico
+6. Conclusões e trabalhos futuros 1sl
+- bullet list
+
+
 ## 13/10/2021 - P, J
 - Desenvolver novo algoritmo para mapear as edges de um grafo de DeBruijn
   - O algoritmo leva em consideração que, para cada kmer, os próximos kmers só podem ir por 4 caminhos => A, C, G, T (1 byte é mais do que o suficiente)
